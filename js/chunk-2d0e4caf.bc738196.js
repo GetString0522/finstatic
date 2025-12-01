@@ -1,0 +1,1 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d0e4caf"],{9277:function(e,t,n){"use strict";n.r(t);var u=function(){var e=this,t=e._self._c;return t("div",[t("router-view",{key:e.key,staticClass:"avue-view"})],1)},c=[],i={computed:{key:function(){return this.$route.path}}},r=i,s=n("1805"),a=Object(s["a"])(r,u,c,!1,null,null,null);t["default"]=a.exports}}]);
